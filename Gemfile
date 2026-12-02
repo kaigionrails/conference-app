@@ -11,7 +11,7 @@ gem "propshaft"
 gem "pg", "~> 1.7"
 
 # Use the Puma web server [https://github.com/puma/puma]
-gem "puma", "~> 8.0"
+gem "puma", "~> 8.1"
 
 gem "rack-contrib", "~> 2.5.0"
 
