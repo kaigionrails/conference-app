@@ -25,6 +25,12 @@ updates:
           - "activestorage"
           - "activesupport"
           - "railties"
+      bundler:
+        patterns:
+          - "*"
+        update-types:
+          - "minor"
+          - "patch"
   - package-ecosystem: "npm"
     directory: "/"
     schedule:
@@ -33,7 +39,20 @@ updates:
       hotwired:
         patterns:
           - "@hotwired/*"
+      npm:
+        patterns:
+          - "*"
+        update-types:
+          - "minor"
+          - "patch"
   - package-ecosystem: "github-actions"
     directory: "/"
     schedule:
       interval: "weekly"
+    groups:
+      github-actions:
+        patterns:
+          - "*"
+        update-types:
+          - "minor"
+          - "patch"
