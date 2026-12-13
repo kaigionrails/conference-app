@@ -3,7 +3,7 @@
 # @rbs module-self Talk
 module TalkDecorator
   def sanitized_abstract
-    markdown = Commonmarker.to_html(abstract)
+    markdown = MarkdownRenderer.to_html(abstract)
     # Allow style attribute for fenced code blocks
     sanitizer.sanitize(markdown, attributes: %w[href style]).html_safe
   end
