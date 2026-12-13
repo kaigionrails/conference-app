@@ -1,0 +1,14 @@
+# Generated from lib/markdown_renderer.rb with RBS::Inline
+
+# Renders the Markdown that speakers and attendees write (talk abstracts, bios,
+# profile descriptions) as HTML. The result is not sanitized.
+module MarkdownRenderer
+  # Commonmarker 3 renders plain CommonMark by default. These are the defaults
+  # of Commonmarker 2, which the existing texts were written against: GFM
+  # extensions, hard line breaks, heading anchors and syntax highlighting.
+  COMMONMARKER: Commonmarker
+
+  # @rbs markdown: String
+  # @rbs return: String
+  def self.to_html: (String markdown) -> String
+end

@@ -3,7 +3,7 @@
 # @rbs module-self Speaker
 module SpeakerDecorator
   def sanitized_bio
-    markdown = Commonmarker.to_html(bio)
+    markdown = MarkdownRenderer.to_html(bio)
     sanitizer.sanitize(markdown).html_safe
   end
 

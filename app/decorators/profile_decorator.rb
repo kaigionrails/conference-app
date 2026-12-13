@@ -3,7 +3,7 @@
 # @rbs module-self Profile
 module ProfileDecorator
   def sanitized_description
-    markdown = Commonmarker.to_html(description)
+    markdown = MarkdownRenderer.to_html(description)
     sanitizer.sanitize(markdown).html_safe
   end
 
