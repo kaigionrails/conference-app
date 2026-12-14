@@ -13,13 +13,4 @@ module ActiveStorage
                            | ...
     end
   end
-
-  module Attached::Changes
-    class CreateOne
-      def attachable: () -> untyped
-    end
-
-    class DeleteOne
-    end
-  end
 end
