@@ -8,14 +8,14 @@
     "@rails/actiontext": "8.1.401",
     "@rails/request.js": "0.0.13",
     "esbuild": "^0.28.2",
-    "hls.js": "1.7.4",
+    "hls.js": "1.7.5",
     "i18n-js": "4.5.4",
-    "jose": "6.2.19",
+    "jose": "6.3.1",
     "jszip": "3.10.2",
     "photoswipe": "5.4.4",
     "qrcode": "1.5.4",
     "stimulus-dropdown": "2.1.0",
-    "trix": "2.1.19"
+    "trix": "2.1.21"
   },
   "pnpm": {
     "overrides": {
