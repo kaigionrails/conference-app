@@ -11,7 +11,7 @@ gem "propshaft"
 gem "pg", "~> 1.7"
 
 # Use the Puma web server [https://github.com/puma/puma]
-gem "puma", "~> 8.1"
+gem "puma", "~> 8.2"
 
 gem "rack-contrib", "~> 2.5.0"
 
@@ -49,7 +49,7 @@ gem "bootsnap", require: false
 gem "kamal", require: false
 
 # Use Active Storage variants [https://guides.rubyonrails.org/active_storage_overview.html#transforming-images]
-gem "image_processing", "~> 2.2"
+gem "image_processing", "~> 2.3"
 gem "ruby-vips"
 gem "qrcode"
 
@@ -87,7 +87,7 @@ gem "maintenance_tasks"
 
 gem "alba"
 
-gem "rails-i18n", "~> 8.1.1"
+gem "rails-i18n", "~> 8.1.2"
 gem "i18n-js"
 
 gem "herb"
